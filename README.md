@@ -4,9 +4,9 @@ A personal portfolio website showcasing my background, technical skills, project
 
 ## Built With
 
-• HTML
-• CSS
-• JavaScript
+- HTML
+- CSS
+- JavaScript
 
 ## Features
 
