@@ -1,53 +1,132 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <title>Razan Alharbi - Personal Website</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4f1eb">
+  <meta name="description" content="Razan Mohammed Alharbi — Information Technology graduate. Explore academic background, technical skills, projects and training experience.">
+  <title>Razan Alharbi | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-    <header>
-        <h1>Welcome to My Website</h1>
-        <p>By Razan Alharbi</p>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Razan Alharbi home">
+        <img src="assets/rh-logo.png" alt="RH monogram — Razan Alharbi" class="rh-logo">
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="#about" data-en="About" data-ar="نبذة عني">About</a>
+        <a href="#education" data-en="Education" data-ar="التعليم">Education</a>
+        <a href="#experience" data-en="Experience" data-ar="الخبرة">Experience</a>
+        <a href="#skills" data-en="Skills" data-ar="المهارات">Skills</a>
+        <a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a>
+        <a href="#contact" data-en="Contact" data-ar="التواصل">Contact</a>
+      </nav>
+      <button class="language-switch" id="languageSwitch" type="button" aria-label="Switch language">العربية</button>
     </header>
 
-    <section>
-        <h2>About Me</h2>
-        <p>Hello! I'm Razan Alharbi, an IT student currently training at Smart Methods.  
-        This personal website is part of my training tasks to improve my web development skills.</p>
-    </section>
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow" data-en="PERSONAL PORTFOLIO · 2026" data-ar="المعرض الشخصي · ٢٠٢٦">PERSONAL PORTFOLIO · 2026</p>
+          <h1><span data-en="Razan" data-ar="رزان">Razan</span><br><em data-en="Alharbi." data-ar="الحربي">Alharbi</em></h1>
+          <p class="hero-role" data-en="Information Technology Graduate" data-ar="خريجة تقنية المعلومات">Information Technology Graduate</p>
+          <p class="hero-intro" data-en="A curious technology professional interested in software development, data, and intelligent systems. This portfolio brings together my academic journey, practical experience, and selected projects." data-ar="مهتمة بالتقنية وتطوير البرمجيات وتحليل البيانات والأنظمة الذكية. يجمع هذا الموقع رحلتي الأكاديمية وخبرتي العملية ومجموعة من مشاريعي.">A curious technology professional interested in software development, data, and intelligent systems. This portfolio brings together my academic journey, practical experience, and selected projects.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#projects" data-en="Explore my work" data-ar="استعرض مشاريعي">Explore my work</a>
+            <a class="text-link" href="#contact" data-en="Get in touch ↗" data-ar="تواصلي معي ↗">Get in touch ↗</a>
+          </div>
+        </div>
+        <div class="hero-mark" aria-hidden="true">
+          <div class="mark-frame"><img src="assets/rh-logo.png" alt=""></div>
+          <span class="mark-caption" data-en="LEARN · BUILD · GROW" data-ar="تعلّم · أنجز · تطوّر">LEARN · BUILD · GROW</span>
+        </div>
+        <div class="hero-bottom"><span data-en="BASED IN AL-QASSIM, SAUDI ARABIA" data-ar="القصيم، المملكة العربية السعودية">BASED IN AL-QASSIM, SAUDI ARABIA</span><span>01 / 06</span></div>
+      </section>
 
-    <section>
-        <h2>Skills</h2>
-        <ul>
-            <li>HTML & CSS & JS</li>
-            <li>Python Programming</li>
-            <li>Java & c++</li>
-            <li>Object Oriented Programming</li>
-            <li>Data Analysis</li>
-        </ul>
-    </section>
+      <section class="content-section about-section" id="about">
+        <div class="section-heading"><span class="section-number">01</span><h2 data-en="A little about me" data-ar="نبذة عني">A little about me</h2></div>
+        <div class="about-grid">
+          <p class="lead" data-en="A Information Technology graduate from Qassim University, with a foundation in software development, web applications, databases, and networking." data-ar="خريجة تقنية المعلومات من جامعة القصيم، ولدي أساس معرفي في تطوير البرمجيات وتطبيقات الويب وقواعد البيانات والشبكات.">I am an Information Technology graduate from Qassim University, with a foundation in software development, web applications, databases, and networking.</p>
+          <div class="about-detail">
+            <p data-en="Through academic projects and practical training, I have explored software development workflows, Linux fundamentals, DevOps tools, and deep-learning applications. I enjoy analyzing problems, learning new technologies, and collaborating with others to build useful solutions." data-ar="من خلال المشاريع الأكاديمية والتدريب العملي، تعرفت على مراحل تطوير البرمجيات وأساسيات Linux وأدوات DevOps وتطبيقات التعلم العميق. أستمتع بتحليل المشكلات وتعلّم التقنيات الجديدة والعمل مع الفريق لبناء حلول مفيدة.">Through academic projects and practical training, I have explored software development workflows, Linux fundamentals, DevOps tools, and deep-learning applications. I enjoy analyzing problems, learning new technologies, and collaborating with others to build useful solutions.</p>
+            <div class="traits"><span data-en="Problem solving" data-ar="حل المشكلات">Problem solving</span><span data-en="Analytical thinking" data-ar="التفكير التحليلي">Analytical thinking</span><span data-en="Teamwork" data-ar="العمل الجماعي">Teamwork</span><span data-en="Continuous learning" data-ar="التعلم المستمر">Continuous learning</span></div>
+          </div>
+        </div>
+      </section>
 
-    <section>
-        <h2>Projects</h2>
-        <ul>
-            <li>Sudoku Solver in Python</li>
-            <li>Calendar Management System</li>
-            <li>Simple MVC Student Management System</li>
-            <li>website for listining and reading stories for kids</li>
-            <li>This Personal Website</li>
-        </ul>
-    </section>
+      <section class="content-section" id="education">
+        <div class="section-heading"><span class="section-number">02</span><h2 data-en="Education" data-ar="التعليم">Education</h2></div>
+        <article class="timeline-card">
+          <div><p class="card-kicker" data-en="BACHELOR'S DEGREE" data-ar="درجة البكالوريوس">BACHELOR'S DEGREE</p><h3 data-en="Bachelor of Information Technology" data-ar="بكالوريوس تقنية المعلومات">Bachelor of Information Technology</h3><p class="muted" data-en="Qassim University" data-ar="جامعة القصيم">Qassim University</p></div>
+          <span class="date-pill">2020 — 2026</span>
+        </article>
+      </section>
 
-    <section>
-        <h2>Contact Me</h2>
-        <p>Email: RazanAlharbi13@hotmail.com</p>
-        <p>Phone Number: +966 549363404</p>
-        <p>GitHub: <a href="https://github.com/raznharbii" target="_blank">My GitHub Profile</a></p>
-    </section>
+      <section class="content-section" id="experience">
+        <div class="section-heading"><span class="section-number">03</span><h2 data-en="Practical experience" data-ar="الخبرة العملية">Practical experience</h2></div>
+        <article class="timeline-card experience-card">
+          <div><p class="card-kicker" data-en="TECHNICAL TRAINEE" data-ar="متدربة تقنية">TECHNICAL TRAINEE</p><h3>Smart Methods</h3>
+            <ul class="detail-list">
+              <li data-en="Participated in web application development activities and learned about software development life cycles." data-ar="المشاركة في أنشطة تطوير تطبيقات الويب والتعرف على مراحل تطوير الأنظمة التقنية.">Participated in web application development activities and learned about software development life cycles.</li>
+              <li data-en="Worked with Linux fundamentals and DevOps tools." data-ar="التعامل مع أساسيات أنظمة Linux وأدوات DevOps.">Worked with Linux fundamentals and DevOps tools.</li>
+              <li data-en="Gained practical exposure to software development concepts in a technology environment." data-ar="اكتساب خبرة عملية في مفاهيم تطوير البرمجيات ضمن بيئة تقنية.">Gained practical exposure to software development concepts in a technology environment.</li>
+            </ul>
+          </div>
+          <span class="date-pill" data-en="Training" data-ar="تدريب">Training</span>
+        </article>
+      </section>
 
-    <footer>
-        <p>&copy; 2025 Razan Alharbi</p>
-    </footer>
+      <section class="content-section skills-section" id="skills">
+        <div class="section-heading"><span class="section-number">04</span><h2 data-en="Technical skills" data-ar="المهارات التقنية">Technical skills</h2></div>
+        <div class="skills-grid">
+          <article class="skill-card"><span class="skill-index">01</span><h3 data-en="Programming languages" data-ar="لغات البرمجة">Programming languages</h3><p>Python · Java · JavaScript · PHP · SQL</p></article>
+          <article class="skill-card"><span class="skill-index">02</span><h3 data-en="Web development" data-ar="تطوير الويب">Web development</h3><p>HTML · CSS · JavaScript</p></article>
+          <article class="skill-card"><span class="skill-index">03</span><h3 data-en="Databases" data-ar="قواعد البيانات">Databases</h3><p>MySQL · SQL · NoSQL</p></article>
+          <article class="skill-card"><span class="skill-index">04</span><h3 data-en="Systems & tools" data-ar="الأنظمة والأدوات">Systems & tools</h3><p>Linux · DevOps · Microsoft Word · Excel · PowerPoint</p></article>
+          <article class="skill-card"><span class="skill-index">05</span><h3 data-en="Technology areas" data-ar="مجالات تقنية">Technology areas</h3><p data-en="Networking · Cybersecurity · Data analysis · Artificial intelligence · Deep learning" data-ar="الشبكات · الأمن السيبراني · تحليل البيانات · الذكاء الاصطناعي · التعلم العميق">Networking · Cybersecurity · Data analysis · Artificial intelligence · Deep learning</p></article>
+          <article class="skill-card"><span class="skill-index">06</span><h3 data-en="Professional strengths" data-ar="المهارات الشخصية">Professional strengths</h3><p data-en="Problem solving · Analytical thinking · Fast learning · Teamwork" data-ar="حل المشكلات · التفكير التحليلي · سرعة التعلم · العمل الجماعي">Problem solving · Analytical thinking · Fast learning · Teamwork</p></article>
+        </div>
+      </section>
+
+      <section class="content-section projects-section" id="projects">
+        <div class="section-heading"><span class="section-number">05</span><h2 data-en="Selected projects" data-ar="مشاريع مختارة">Selected projects</h2></div>
+        <div class="projects-grid">
+          <article class="project-card featured-project"><div class="project-top"><span data-en="GRADUATION PROJECT" data-ar="مشروع التخرج">GRADUATION PROJECT</span><span>01</span></div><h3 data-en="Atrial Fibrillation Detection Using ECG" data-ar="نظام الكشف عن الرجفان الأذيني باستخدام تخطيط القلب">Atrial Fibrillation Detection Using ECG</h3><p data-en="Developed a deep-learning model to analyze ECG signals and classify them for atrial fibrillation detection. Used Python, TensorFlow, and Google Colab to build and train the model." data-ar="تطوير نموذج تعلم عميق لتحليل إشارات تخطيط القلب وتصنيفها بهدف الكشف عن الرجفان الأذيني، باستخدام Python وTensorFlow وGoogle Colab لبناء النموذج وتدريبه.">Developed a deep-learning model to analyze ECG signals and classify them for atrial fibrillation detection. Used Python, TensorFlow, and Google Colab to build and train the model.</p><div class="tag-row"><span>Python</span><span>TensorFlow</span><span>Google Colab</span><span>Deep Learning</span></div><p class="project-note" data-en="Model evaluation: Accuracy · Precision · Recall · F1-score · AUC" data-ar="تقييم النموذج: Accuracy · Precision · Recall · F1-score · AUC">Model evaluation: Accuracy · Precision · Recall · F1-score · AUC</p></article>
+          <article class="project-card"><div class="project-top"><span data-en="WEB DEVELOPMENT" data-ar="تطوير ويب">WEB DEVELOPMENT</span><span>02</span></div><h3 data-en="Database-Connected Web Application" data-ar="تطبيق ويب مرتبط بقاعدة بيانات">Database-Connected Web Application</h3><p data-en="Designed and developed a web application connected to a database to manage, store, and retrieve information, including user-interface development." data-ar="تصميم وتطوير تطبيق ويب مرتبط بقاعدة بيانات لإدارة البيانات وتخزينها واسترجاعها، مع تطوير واجهات المستخدم.">Designed and developed a web application connected to a database to manage, store, and retrieve information, including user-interface development.</p><div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>SQL</span></div></article>
+          <article class="project-card"><div class="project-top"><span data-en="PYTHON" data-ar="بايثون">PYTHON</span><span>03</span></div><h3>Sudoku Solver</h3><p data-en="A Python project for solving Sudoku puzzles." data-ar="مشروع بلغة Python لحل ألغاز السودوكو.">A Python project for solving Sudoku puzzles.</p><div class="tag-row"><span>Python</span><span>Problem Solving</span></div></article>
+          <article class="project-card"><div class="project-top"><span data-en="SOFTWARE DEVELOPMENT" data-ar="تطوير برمجيات">SOFTWARE DEVELOPMENT</span><span>04</span></div><h3 data-en="Calendar Management System" data-ar="نظام إدارة التقويم">Calendar Management System</h3><p data-en="A project focused on organizing and managing calendar information." data-ar="مشروع يركز على تنظيم وإدارة معلومات التقويم.">A project focused on organizing and managing calendar information.</p></article>
+          <article class="project-card"><div class="project-top"><span data-en="SOFTWARE DEVELOPMENT" data-ar="تطوير برمجيات">SOFTWARE DEVELOPMENT</span><span>05</span></div><h3 data-en="MVC Student Management System" data-ar="نظام إدارة الطلاب باستخدام MVC">MVC Student Management System</h3><p data-en="A simple student management system structured around the Model–View–Controller pattern." data-ar="نظام مبسط لإدارة الطلاب يعتمد على نمط Model–View–Controller.">A simple student management system structured around the Model–View–Controller pattern.</p></article>
+          <article class="project-card"><div class="project-top"><span data-en="WEB DEVELOPMENT" data-ar="تطوير ويب">WEB DEVELOPMENT</span><span>06</span></div><h3 data-en="Children's Stories Website" data-ar="موقع قصص الأطفال">Children's Stories Website</h3><p data-en="A website for browsing, listening to, and reading stories for children." data-ar="موقع لاستعراض القصص المخصصة للأطفال والاستماع إليها وقراءتها.">A website for browsing, listening to, and reading stories for children.</p></article>
+          <article class="project-card"><div class="project-top"><span data-en="PERSONAL PROJECT" data-ar="مشروع شخصي">PERSONAL PROJECT</span><span>07</span></div><h3 data-en="Personal Portfolio Website" data-ar="الموقع الشخصي">Personal Portfolio Website</h3><p data-en="This portfolio website, created to present my background, skills, and projects." data-ar="هذا الموقع الشخصي لعرض خلفيتي ومهاراتي ومشاريعي.">This portfolio website, created to present my background, skills, and projects.</p></article>
+        </div>
+      </section>
+
+      <section class="content-section credentials-section" id="certificates">
+        <div class="section-heading"><span class="section-number">06</span><h2 data-en="Courses & languages" data-ar="الدورات واللغات">Courses & languages</h2></div>
+        <div class="credentials-grid">
+          <div class="credential-panel"><h3 data-en="Professional courses" data-ar="الدورات التدريبية">Professional courses</h3><ul class="course-list"><li><span>Oracle Database 12c: Basic SQL</span><small>LinkedIn Learning · 2024</small></li><li><span>Oracle Database 12c: Advanced SQL</span><small>LinkedIn Learning · 2024</small></li><li><span>Learning NoSQL Databases</span><small>LinkedIn Learning · 2024</small></li></ul></div>
+          <div class="credential-panel"><h3 data-en="Languages" data-ar="اللغات">Languages</h3><div class="language-item"><span data-en="Arabic" data-ar="العربية">Arabic</span><strong data-en="Native" data-ar="اللغة الأم">Native</strong></div><div class="language-item"><span data-en="English" data-ar="الإنجليزية">English</span><strong>Intermediat</strong></div></div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <p class="eyebrow" data-en="LET'S CONNECT" data-ar="لنبقَ على تواصل">LET'S CONNECT</p>
+        <h2 data-en="Have an opportunity in mind?" data-ar="هل لديك فرصة مناسبة؟">Have an opportunity in mind?</h2>
+        <p data-en="I would be glad to connect and explore opportunities to learn, contribute, and grow." data-ar="يسعدني التواصل واستكشاف الفرص التي تتيح لي التعلم والمساهمة والتطور.">I would be glad to connect and explore opportunities to learn, contribute, and grow.</p>
+        <div class="contact-links">
+          <a href="mailto:RazanAlharbi13@hotmail.com">RazanAlharbi13@hotmail.com ↗</a>
+          <a href="tel:+966549363404" dir="ltr">+966 54 936 3404 ↗</a>
+          <a href="https://github.com/raznharbii" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><a href="#home" class="footer-monogram">RH.</a><span data-en="Designed with care · © 2026 Razan Alharbi" data-ar="صُمم بعناية · © ٢٠٢٦ رزان الحربي">Designed with care · © 2026 Razan Alharbi</span><a href="#home" data-en="Back to top ↑" data-ar="العودة للأعلى ↑">Back to top ↑</a></footer>
+  </div>
 </body>
 </html>
