@@ -10,9 +10,9 @@ A personal portfolio website showcasing my background, technical skills, project
 
 ## Features
 
-• Arabic and English support.
-• Responsive design.
-• Clean and simple interface.
+- Arabic and English support.
+- Responsive design.
+- Clean and simple interface.
 
 ⸻
 
