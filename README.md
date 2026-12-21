@@ -1,14 +1,14 @@
-#Personal Portfolio
+# Personal Portfolio
 
 A personal portfolio website showcasing my background, technical skills, projects, and experience in Information Technology.
 
-##Built With
+## Built With
 
 • HTML
 • CSS
 • JavaScript
 
-##Features
+## Features
 
 • Arabic and English support.
 • Responsive design.
