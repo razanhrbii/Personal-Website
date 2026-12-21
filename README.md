@@ -1,15 +1,19 @@
-# Personal Website
+Razan Alharbi – Personal Portfolio
 
-simple website for my personal information
-This is a simple personal website created as part of Smart Methods training.
+A personal portfolio website showcasing my background, technical skills, projects, and experience in Information Technology.
 
-## Features:
-- HTML structure
-- CSS styling
+Built With
 
-## How to run:
-1. Download the files
-2. Open index.html in your browser
+• HTML
+• CSS
+• JavaScript
 
-## Author:
-Razan Alharbi
+Features
+
+• Arabic and English support.
+• Responsive design.
+• Clean and simple interface.
+
+⸻
+
+Created by Razan Alharbi.
